@@ -1,0 +1,712 @@
+{
+ "AAPL": {
+  "verdict": "حلال",
+  "reason": "ديون 1.6%، نقد/أوراق 2.7%، دخل محرم 0.00% — Electronic Computers",
+  "ratios": {
+   "debt_to_mcap": 0.01589350263136882,
+   "interest_assets_to_mcap": 0.02716701555125375,
+   "impure_to_revenue": 0.0,
+   "mcap": 5040487415397.4,
+   "sic": 3571
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "AAPL"
+ },
+ "ABT": {
+  "verdict": "حلال",
+  "reason": "ديون 7.3%، نقد/أوراق 2.4%، دخل محرم 0.69% — Pharmaceutical Preparations",
+  "ratios": {
+   "debt_to_mcap": 0.07310774908742623,
+   "interest_assets_to_mcap": 0.024303279880714512,
+   "impure_to_revenue": 0.006948204295253564,
+   "mcap": 176848557935.20325,
+   "sic": 2834
+  },
+  "purification_ratio": 0.006948204295253564,
+  "asof": "2026-12-04",
+  "ticker": "ABT"
+ },
+ "ACN": {
+  "verdict": "حلال",
+  "reason": "ديون 6.4%، نقد/أوراق 8.1%، دخل محرم 0.49% — Services-Business Services, NEC",
+  "ratios": {
+   "debt_to_mcap": 0.06419766105507911,
+   "interest_assets_to_mcap": 0.0807087426573145,
+   "impure_to_revenue": 0.004896038462489845,
+   "mcap": 159062928963.081,
+   "sic": 7389
+  },
+  "purification_ratio": 0.004896038462489845,
+  "asof": "2026-12-04",
+  "ticker": "ACN"
+ },
+ "ADBE": {
+  "verdict": "حلال",
+  "reason": "ديون 6.5%، نقد/أوراق 6.7%، دخل محرم 1.11% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.06503353340093641,
+   "interest_assets_to_mcap": 0.06651987934842744,
+   "impure_to_revenue": 0.011106903950523791,
+   "mcap": 84771651049.80469,
+   "sic": 7372
+  },
+  "purification_ratio": 0.011106903950523791,
+  "asof": "2026-12-04",
+  "ticker": "ADBE"
+ },
+ "AMAT": {
+  "verdict": "حلال",
+  "reason": "ديون 2.8%، نقد/أوراق 3.4%، دخل محرم 1.43% — Semiconductors & Related Devices",
+  "ratios": {
+   "debt_to_mcap": 0.02835630159563375,
+   "interest_assets_to_mcap": 0.034021702418111525,
+   "impure_to_revenue": 0.01431190073322053,
+   "mcap": 273060997531.22433,
+   "sic": 3674
+  },
+  "purification_ratio": 0.01431190073322053,
+  "asof": "2026-12-04",
+  "ticker": "AMAT"
+ },
+ "AMD": {
+  "verdict": "حلال",
+  "reason": "ديون 1.0%، نقد/أوراق 2.0%، دخل محرم 0.00% — Semiconductors & Related Devices",
+  "ratios": {
+   "debt_to_mcap": 0.009887511640018101,
+   "interest_assets_to_mcap": 0.019613401689038797,
+   "impure_to_revenue": 0.0,
+   "mcap": 804347978495.5723,
+   "sic": 3674
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "AMD"
+ },
+ "AMZN": {
+  "verdict": "حلال",
+  "reason": "ديون 6.5%، نقد/أوراق 4.2%، دخل محرم 0.61% — Retail-Catalog & Mail-Order Houses",
+  "ratios": {
+   "debt_to_mcap": 0.06477930477905362,
+   "interest_assets_to_mcap": 0.04186834343813041,
+   "impure_to_revenue": 0.006110829041851019,
+   "mcap": 2798223917627.0483,
+   "sic": 5961
+  },
+  "purification_ratio": 0.006110829041851019,
+  "asof": "2026-12-04",
+  "ticker": "AMZN"
+ },
+ "ANET": {
+  "verdict": "حلال",
+  "reason": "ديون 0.0%، نقد/أوراق 5.7%، دخل محرم 4.26% — Computer Communications Equipment",
+  "ratios": {
+   "debt_to_mcap": 0.0,
+   "interest_assets_to_mcap": 0.0565077301278879,
+   "impure_to_revenue": 0.0425730370765182,
+   "mcap": 254133371974.0541,
+   "sic": 3576
+  },
+  "purification_ratio": 0.0425730370765182,
+  "asof": "2026-12-04",
+  "ticker": "ANET"
+ },
+ "AVGO": {
+  "verdict": "حلال",
+  "reason": "ديون 3.6%، نقد/أوراق 1.5%، دخل محرم 0.54% — Semiconductors & Related Devices",
+  "ratios": {
+   "debt_to_mcap": 0.036175720036748835,
+   "interest_assets_to_mcap": 0.014596558135967507,
+   "impure_to_revenue": 0.005431464930267503,
+   "mcap": 1642510499850.1663,
+   "sic": 3674
+  },
+  "purification_ratio": 0.005431464930267503,
+  "asof": "2026-12-04",
+  "ticker": "AVGO"
+ },
+ "CDNS": {
+  "verdict": "حلال",
+  "reason": "ديون 3.0%، نقد/أوراق 1.9%، دخل محرم 1.92% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.02955717836684837,
+   "interest_assets_to_mcap": 0.019118440844556415,
+   "impure_to_revenue": 0.019178520298922416,
+   "mcap": 84014853149.35303,
+   "sic": 7372
+  },
+  "purification_ratio": 0.019178520298922416,
+  "asof": "2026-12-04",
+  "ticker": "CDNS"
+ },
+ "COST": {
+  "verdict": "حلال",
+  "reason": "ديون 1.3%، نقد/أوراق 4.5%، دخل محرم 0.26% — Retail-Variety Stores",
+  "ratios": {
+   "debt_to_mcap": 0.01269620564367585,
+   "interest_assets_to_mcap": 0.04450265266110917,
+   "impure_to_revenue": 0.0025832470434356096,
+   "mcap": 485341855113.17505,
+   "sic": 5331
+  },
+  "purification_ratio": 0.0025832470434356096,
+  "asof": "2026-12-04",
+  "ticker": "COST"
+ },
+ "CRM": {
+  "verdict": "حلال",
+  "reason": "ديون 27.0%، نقد/أوراق 5.0%، دخل محرم 1.30% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.26993425509300567,
+   "interest_assets_to_mcap": 0.050325444784612795,
+   "impure_to_revenue": 0.012980132450331127,
+   "mcap": 145572483886.71875,
+   "sic": 7372
+  },
+  "purification_ratio": 0.012980132450331127,
+  "asof": "2026-12-04",
+  "ticker": "CRM"
+ },
+ "CSCO": {
+  "verdict": "حلال",
+  "reason": "ديون 6.9%، نقد/أوراق 3.7%، دخل محرم 1.37% — Computer Communications Equipment",
+  "ratios": {
+   "debt_to_mcap": 0.06930590078144742,
+   "interest_assets_to_mcap": 0.036872906842144615,
+   "impure_to_revenue": 0.013675483616265298,
+   "mcap": 429963389321.92236,
+   "sic": 3576
+  },
+  "purification_ratio": 0.013675483616265298,
+  "asof": "2026-12-04",
+  "ticker": "CSCO"
+ },
+ "CTAS": {
+  "verdict": "حلال",
+  "reason": "ديون 1.6%، نقد/أوراق 0.3%، دخل محرم 0.05% — Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+  "ratios": {
+   "debt_to_mcap": 0.016485236108721865,
+   "interest_assets_to_mcap": 0.0028091188096766805,
+   "impure_to_revenue": 0.0004533607060105403,
+   "mcap": 86717229317.9146,
+   "sic": 2320
+  },
+  "purification_ratio": 0.0004533607060105403,
+  "asof": "2026-12-04",
+  "ticker": "CTAS"
+ },
+ "CVX": {
+  "verdict": "حلال",
+  "reason": "ديون 12.9%، نقد/أوراق 3.3%، دخل محرم 0.00% — Petroleum Refining",
+  "ratios": {
+   "debt_to_mcap": 0.12874355111291147,
+   "interest_assets_to_mcap": 0.03335346265268142,
+   "impure_to_revenue": 0.0,
+   "mcap": 417317990187.17456,
+   "sic": 2911
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "CVX"
+ },
+ "FTNT": {
+  "verdict": "حلال",
+  "reason": "ديون 0.4%، نقد/أوراق 3.1%، دخل محرم 0.00% — Computer Peripheral Equipment, NEC",
+  "ratios": {
+   "debt_to_mcap": 0.004111032427090134,
+   "interest_assets_to_mcap": 0.03101757839678989,
+   "impure_to_revenue": 0.0,
+   "mcap": 120918530519.07372,
+   "sic": 3577
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "FTNT"
+ },
+ "GOOGL": {
+  "verdict": "حلال",
+  "reason": "ديون 1.4%، نقد/أوراق 7.4%، دخل محرم 1.08% — Services-Computer Programming, Data Processing, Etc.",
+  "ratios": {
+   "debt_to_mcap": 0.013686874403501028,
+   "interest_assets_to_mcap": 0.07391999654923735,
+   "impure_to_revenue": 0.010766167869803096,
+   "mcap": 3586282634948.7305,
+   "sic": 7370
+  },
+  "purification_ratio": 0.010766167869803096,
+  "asof": "2026-12-04",
+  "ticker": "GOOGL"
+ },
+ "HD": {
+  "verdict": "حلال",
+  "reason": "ديون 15.5%، نقد/أوراق 0.6%، دخل محرم 0.08% — Retail-Lumber & Other Building Materials Dealers",
+  "ratios": {
+   "debt_to_mcap": 0.15533686798029997,
+   "interest_assets_to_mcap": 0.005557629280173624,
+   "impure_to_revenue": 0.000752961750757516,
+   "mcap": 354107822020.5646,
+   "sic": 5211
+  },
+  "purification_ratio": 0.000752961750757516,
+  "asof": "2026-12-04",
+  "ticker": "HD"
+ },
+ "HLAL": {
+  "verdict": "حلال",
+  "reason": "ETF معتمد شرعياً: Wahed FTSE USA Shariah",
+  "ratios": {},
+  "purification_ratio": 0.0,
+  "purification_note": "الصندوق يطهّر داخلياً أو ينشر نسبة التطهير — راجعها من موقع الصندوق",
+  "asof": "2026-12-04",
+  "ticker": "HLAL"
+ },
+ "INTU": {
+  "verdict": "حلال",
+  "reason": "ديون 9.6%، نقد/أوراق 12.7%، دخل محرم 0.00% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.09621007067364958,
+   "interest_assets_to_mcap": 0.12712182987304232,
+   "impure_to_revenue": 0.0,
+   "mcap": 71946730228.27148,
+   "sic": 7372
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "INTU"
+ },
+ "ISRG": {
+  "verdict": "حلال",
+  "reason": "ديون 0.0%، نقد/أوراق 4.7%، دخل محرم 0.00% — Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+  "ratios": {
+   "debt_to_mcap": 0.0,
+   "interest_assets_to_mcap": 0.04712561824839714,
+   "impure_to_revenue": 0.0,
+   "mcap": 145243717842.0,
+   "sic": 3842
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "ISRG"
+ },
+ "JNJ": {
+  "verdict": "حلال",
+  "reason": "ديون 8.9%، نقد/أوراق 2.7%، دخل محرم 1.12% — Pharmaceutical Preparations",
+  "ratios": {
+   "debt_to_mcap": 0.0892300619531438,
+   "interest_assets_to_mcap": 0.027069123214100394,
+   "impure_to_revenue": 0.011211024173770874,
+   "mcap": 636444699879.5247,
+   "sic": 2834
+  },
+  "purification_ratio": 0.011211024173770874,
+  "asof": "2026-12-04",
+  "ticker": "JNJ"
+ },
+ "KLAC": {
+  "verdict": "حلال",
+  "reason": "ديون 2.8%، نقد/أوراق 0.8%، دخل محرم 1.30% — Optical Instruments & Lenses",
+  "ratios": {
+   "debt_to_mcap": 0.02846924967709358,
+   "interest_assets_to_mcap": 0.007620350299071654,
+   "impure_to_revenue": 0.013038426519550533,
+   "mcap": 201034065348.23328,
+   "sic": 3827
+  },
+  "purification_ratio": 0.013038426519550533,
+  "asof": "2026-12-04",
+  "ticker": "KLAC"
+ },
+ "LIN": {
+  "verdict": "حلال",
+  "reason": "ديون 12.8%، نقد/أوراق 1.6%، دخل محرم 0.61% — Industrial Inorganic Chemicals",
+  "ratios": {
+   "debt_to_mcap": 0.12795073110317132,
+   "interest_assets_to_mcap": 0.016278939356742326,
+   "impure_to_revenue": 0.006149591008062143,
+   "mcap": 242460513765.92004,
+   "sic": 2810
+  },
+  "purification_ratio": 0.006149591008062143,
+  "asof": "2026-12-04",
+  "ticker": "LIN"
+ },
+ "LLY": {
+  "verdict": "حلال",
+  "reason": "ديون 3.8%، نقد/أوراق 0.4%، دخل محرم 0.00% — Pharmaceutical Preparations",
+  "ratios": {
+   "debt_to_mcap": 0.03783102274046816,
+   "interest_assets_to_mcap": 0.003733198918998585,
+   "impure_to_revenue": 0.0,
+   "mcap": 1308529254934.634,
+   "sic": 2834
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "LLY"
+ },
+ "LRCX": {
+  "verdict": "حلال",
+  "reason": "ديون 1.4%، نقد/أوراق 2.8%، دخل محرم 0.84% — Special Industry Machinery, NEC",
+  "ratios": {
+   "debt_to_mcap": 0.014125461518627182,
+   "interest_assets_to_mcap": 0.028276608033700707,
+   "impure_to_revenue": 0.008444523643194137,
+   "mcap": 263500133789.7339,
+   "sic": 3559
+  },
+  "purification_ratio": 0.008444523643194137,
+  "asof": "2026-12-04",
+  "ticker": "LRCX"
+ },
+ "META": {
+  "verdict": "مشكوك",
+  "reason": "عدد الأسهم أو السعر غير متوفر",
+  "ratios": {},
+  "purification_ratio": null,
+  "asof": "2026-12-04",
+  "ticker": "META"
+ },
+ "MRK": {
+  "verdict": "حلال",
+  "reason": "ديون 15.3%، نقد/أوراق 3.2%، دخل محرم 0.53% — Pharmaceutical Preparations",
+  "ratios": {
+   "debt_to_mcap": 0.1528129804626057,
+   "interest_assets_to_mcap": 0.032266422320934365,
+   "impure_to_revenue": 0.005276030210272108,
+   "mcap": 351913821962.0,
+   "sic": 2834
+  },
+  "purification_ratio": 0.005276030210272108,
+  "asof": "2026-12-04",
+  "ticker": "MRK"
+ },
+ "MSFT": {
+  "verdict": "حلال",
+  "reason": "ديون 1.0%، نقد/أوراق 1.9%، دخل محرم 0.00% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.010228462977894842,
+   "interest_assets_to_mcap": 0.018596655061610956,
+   "impure_to_revenue": 0.0,
+   "mcap": 3468849628402.573,
+   "sic": 7372
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "MSFT"
+ },
+ "MU": {
+  "verdict": "حلال",
+  "reason": "ديون 0.4%، نقد/أوراق 8.5%، دخل محرم 0.00% — Semiconductors & Related Devices",
+  "ratios": {
+   "debt_to_mcap": 0.0038124494179191367,
+   "interest_assets_to_mcap": 0.08533011977724586,
+   "impure_to_revenue": 0.0,
+   "mcap": 861126179030.563,
+   "sic": 3674
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "MU"
+ },
+ "NKE": {
+  "verdict": "حلال",
+  "reason": "ديون 25.7%، نقد/أوراق 22.4%، دخل محرم 0.60% — Rubber & Plastics Footwear",
+  "ratios": {
+   "debt_to_mcap": 0.25741809828631423,
+   "interest_assets_to_mcap": 0.2237417693868581,
+   "impure_to_revenue": 0.005991637570584939,
+   "mcap": 30852531554.19741,
+   "sic": 3021
+  },
+  "purification_ratio": 0.005991637570584939,
+  "asof": "2026-12-04",
+  "ticker": "NKE"
+ },
+ "NOW": {
+  "verdict": "حلال",
+  "reason": "ديون 10.6%، نقد/أوراق 7.7%، دخل محرم 0.00% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.10566012878151607,
+   "interest_assets_to_mcap": 0.0765552865745544,
+   "impure_to_revenue": 0.0,
+   "mcap": 91084500000.0,
+   "sic": 7372
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "NOW"
+ },
+ "NVDA": {
+  "verdict": "حلال",
+  "reason": "ديون 0.9%، نقد/أوراق 0.6%، دخل محرم 1.07% — Semiconductors & Related Devices",
+  "ratios": {
+   "debt_to_mcap": 0.009194934319287505,
+   "interest_assets_to_mcap": 0.006184796227530104,
+   "impure_to_revenue": 0.010651205438598117,
+   "mcap": 3628737176513.672,
+   "sic": 3674
+  },
+  "purification_ratio": 0.010651205438598117,
+  "asof": "2026-12-04",
+  "ticker": "NVDA"
+ },
+ "ODFL": {
+  "verdict": "حلال",
+  "reason": "ديون 0.1%، نقد/أوراق 1.2%، دخل محرم 0.00% — Trucking (No Local)",
+  "ratios": {
+   "debt_to_mcap": 0.0005233474668428858,
+   "interest_assets_to_mcap": 0.01220290819611691,
+   "impure_to_revenue": 0.0,
+   "mcap": 38205974551.8988,
+   "sic": 4213
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "ODFL"
+ },
+ "PANW": {
+  "verdict": "حلال",
+  "reason": "ديون 0.0%، نقد/أوراق 0.8%، دخل محرم 3.26% — Computer Peripheral Equipment, NEC",
+  "ratios": {
+   "debt_to_mcap": 0.0,
+   "interest_assets_to_mcap": 0.008079569775848188,
+   "impure_to_revenue": 0.032578397212543554,
+   "mcap": 379228113006.5918,
+   "sic": 3577
+  },
+  "purification_ratio": 0.032578397212543554,
+  "asof": "2026-12-04",
+  "ticker": "PANW"
+ },
+ "PEP": {
+  "verdict": "حرام",
+  "reason": "الديون 34.5% ≥ 30%",
+  "ratios": {
+   "debt_to_mcap": 0.3452365882937546,
+   "interest_assets_to_mcap": 0.05899555990405655,
+   "impure_to_revenue": 0.0,
+   "mcap": 190116002259.1596,
+   "sic": 2080
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "PEP"
+ },
+ "PG": {
+  "verdict": "حلال",
+  "reason": "ديون 10.8%، نقد/أوراق 3.8%، دخل محرم 0.49% — Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+  "ratios": {
+   "debt_to_mcap": 0.10779887668380063,
+   "interest_assets_to_mcap": 0.03784858416540827,
+   "impure_to_revenue": 0.004940711462450593,
+   "mcap": 405959703349.82434,
+   "sic": 2840
+  },
+  "purification_ratio": 0.004940711462450593,
+  "asof": "2026-12-04",
+  "ticker": "PG"
+ },
+ "PLTR": {
+  "verdict": "حرام",
+  "reason": "الدخل المحرم 5.12% ≥ 5%",
+  "ratios": {
+   "debt_to_mcap": 0.0,
+   "interest_assets_to_mcap": 0.024194221720046292,
+   "impure_to_revenue": 0.051208527597026085,
+   "mcap": 437911751103.0121,
+   "sic": 7372
+  },
+  "purification_ratio": 0.051208527597026085,
+  "asof": "2026-12-04",
+  "ticker": "PLTR"
+ },
+ "QCOM": {
+  "verdict": "حلال",
+  "reason": "ديون 7.5%، نقد/أوراق 4.2%، دخل محرم 0.98% — Radio & Tv Broadcasting & Communications Equipment",
+  "ratios": {
+   "debt_to_mcap": 0.07528940611847056,
+   "interest_assets_to_mcap": 0.04246882047411121,
+   "impure_to_revenue": 0.009833024118738404,
+   "mcap": 180862098693.84766,
+   "sic": 3663
+  },
+  "purification_ratio": 0.009833024118738404,
+  "asof": "2026-12-04",
+  "ticker": "QCOM"
+ },
+ "REGN": {
+  "verdict": "حلال",
+  "reason": "ديون 2.1%، نقد/أوراق 20.1%، دخل محرم 0.00% — Pharmaceutical Preparations",
+  "ratios": {
+   "debt_to_mcap": 0.021119463794716763,
+   "interest_assets_to_mcap": 0.20057644754408657,
+   "impure_to_revenue": 0.0,
+   "mcap": 94083828041.93481,
+   "sic": 2834
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "REGN"
+ },
+ "SMCI": {
+  "verdict": "حرام",
+  "reason": "الودائع/الأوراق بفائدة 41.1% ≥ 30%",
+  "ratios": {
+   "debt_to_mcap": 0.0,
+   "interest_assets_to_mcap": 0.4113031072821405,
+   "impure_to_revenue": 0.0047850819310882664,
+   "mcap": 17093765827.490227,
+   "sic": 3571
+  },
+  "purification_ratio": 0.0047850819310882664,
+  "asof": "2026-12-04",
+  "ticker": "SMCI"
+ },
+ "SNPS": {
+  "verdict": "حلال",
+  "reason": "ديون 12.3%، نقد/أوراق 4.4%، دخل محرم 3.94% — Services-Prepackaged Software",
+  "ratios": {
+   "debt_to_mcap": 0.12296522379234136,
+   "interest_assets_to_mcap": 0.0441966638591913,
+   "impure_to_revenue": 0.03936447308247679,
+   "mcap": 81627631703.01453,
+   "sic": 7372
+  },
+  "purification_ratio": 0.03936447308247679,
+  "asof": "2026-12-04",
+  "ticker": "SNPS"
+ },
+ "SPRE": {
+  "verdict": "حلال",
+  "reason": "ETF معتمد شرعياً: SP Funds S&P Global REIT Sharia",
+  "ratios": {},
+  "purification_ratio": 0.0,
+  "purification_note": "الصندوق يطهّر داخلياً أو ينشر نسبة التطهير — راجعها من موقع الصندوق",
+  "asof": "2026-12-04",
+  "ticker": "SPRE"
+ },
+ "SPTE": {
+  "verdict": "حلال",
+  "reason": "ETF معتمد شرعياً: SP Funds S&P Global Technology",
+  "ratios": {},
+  "purification_ratio": 0.0,
+  "purification_note": "الصندوق يطهّر داخلياً أو ينشر نسبة التطهير — راجعها من موقع الصندوق",
+  "asof": "2026-12-04",
+  "ticker": "SPTE"
+ },
+ "SPUS": {
+  "verdict": "حلال",
+  "reason": "ETF معتمد شرعياً: SP Funds S&P 500 Sharia Industry Exclusions",
+  "ratios": {},
+  "purification_ratio": 0.0,
+  "purification_note": "الصندوق يطهّر داخلياً أو ينشر نسبة التطهير — راجعها من موقع الصندوق",
+  "asof": "2026-12-04",
+  "ticker": "SPUS"
+ },
+ "SPWO": {
+  "verdict": "حلال",
+  "reason": "ETF معتمد شرعياً: SP Funds S&P World (ex-US) Sharia",
+  "ratios": {},
+  "purification_ratio": 0.0,
+  "purification_note": "الصندوق يطهّر داخلياً أو ينشر نسبة التطهير — راجعها من موقع الصندوق",
+  "asof": "2026-12-04",
+  "ticker": "SPWO"
+ },
+ "TMO": {
+  "verdict": "حلال",
+  "reason": "ديون 16.9%، نقد/أوراق 2.4%، دخل محرم 2.23% — Measuring & Controlling Devices, NEC",
+  "ratios": {
+   "debt_to_mcap": 0.16854043113233183,
+   "interest_assets_to_mcap": 0.023681931918847824,
+   "impure_to_revenue": 0.022286560732561272,
+   "mcap": 257326979102.99902,
+   "sic": 3829
+  },
+  "purification_ratio": 0.022286560732561272,
+  "asof": "2026-12-04",
+  "ticker": "TMO"
+ },
+ "TSLA": {
+  "verdict": "حلال",
+  "reason": "ديون 0.6%، نقد/أوراق 2.7%، دخل محرم 1.77% — Motor Vehicles & Passenger Car Bodies",
+  "ratios": {
+   "debt_to_mcap": 0.005519443862178042,
+   "interest_assets_to_mcap": 0.02706832472260769,
+   "impure_to_revenue": 0.017716473156379513,
+   "mcap": 1678973503744.1118,
+   "sic": 3711
+  },
+  "purification_ratio": 0.017716473156379513,
+  "asof": "2026-12-04",
+  "ticker": "TSLA"
+ },
+ "TXN": {
+  "verdict": "حلال",
+  "reason": "ديون 5.0%، نقد/أوراق 3.0%، دخل محرم 0.00% — Semiconductors & Related Devices",
+  "ratios": {
+   "debt_to_mcap": 0.05034838020968462,
+   "interest_assets_to_mcap": 0.030242457518793963,
+   "impure_to_revenue": 0.0,
+   "mcap": 269224152664.84912,
+   "sic": 3674
+  },
+  "purification_ratio": 0.0,
+  "asof": "2026-12-04",
+  "ticker": "TXN"
+ },
+ "UBER": {
+  "verdict": "حلال",
+  "reason": "ديون 13.2%، نقد/أوراق 9.5%، دخل محرم 1.43% — Services-Business Services, NEC",
+  "ratios": {
+   "debt_to_mcap": 0.13237382741427847,
+   "interest_assets_to_mcap": 0.0949799638182287,
+   "impure_to_revenue": 0.014283791837283965,
+   "mcap": 133417612416.14594,
+   "sic": 7389
+  },
+  "purification_ratio": 0.014283791837283965,
+  "asof": "2026-12-04",
+  "ticker": "UBER"
+ },
+ "UMMA": {
+  "verdict": "حلال",
+  "reason": "ETF معتمد شرعياً: Wahed Dow Jones Islamic World",
+  "ratios": {},
+  "purification_ratio": 0.0,
+  "purification_note": "الصندوق يطهّر داخلياً أو ينشر نسبة التطهير — راجعها من موقع الصندوق",
+  "asof": "2026-12-04",
+  "ticker": "UMMA"
+ },
+ "UNH": {
+  "verdict": "حرام",
+  "reason": "النشاط الأساسي محرم: SIC 6324 Hospital & Medical Service Plans",
+  "ratios": {
+   "sic": 6324
+  },
+  "purification_ratio": null,
+  "asof": "2026-12-04",
+  "ticker": "UNH"
+ },
+ "VRTX": {
+  "verdict": "حلال",
+  "reason": "ديون 3.3%، نقد/أوراق 7.3%، دخل محرم 4.09% — Pharmaceutical Preparations",
+  "ratios": {
+   "debt_to_mcap": 0.03329034500835202,
+   "interest_assets_to_mcap": 0.07277959716332441,
+   "impure_to_revenue": 0.04090390207727496,
+   "mcap": 135072195823.5,
+   "sic": 2834
+  },
+  "purification_ratio": 0.04090390207727496,
+  "asof": "2026-12-04",
+  "ticker": "VRTX"
+ },
+ "XOM": {
+  "verdict": "مشكوك",
+  "reason": "الإيرادات غير متوفرة في القوائم",
+  "ratios": {},
+  "purification_ratio": null,
+  "asof": "2026-12-04",
+  "ticker": "XOM"
+ }
+}

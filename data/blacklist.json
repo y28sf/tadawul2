@@ -1,0 +1,210 @@
+{
+ "tickers": {
+  "AMD": {
+   "reason": "نمط pump & dump",
+   "ts": "2026-12-04T11:06:17.936616+00:00",
+   "promoters": [
+    "stocktwits:AdamBrennan2",
+    "stocktwits:Cheetah007",
+    "stocktwits:EpicComeback",
+    "stocktwits:Flickted",
+    "stocktwits:Gobabygo",
+    "stocktwits:InHibernation",
+    "stocktwits:Jack90",
+    "stocktwits:Jonas842",
+    "stocktwits:Mipel",
+    "stocktwits:RoniToni",
+    "stocktwits:SA449",
+    "stocktwits:SPD2025",
+    "stocktwits:ShakeThatMoneyMaker",
+    "stocktwits:StockAuthority123",
+    "stocktwits:StockPlaza",
+    "stocktwits:Stockadvisor07",
+    "stocktwits:Sub_Zero0",
+    "stocktwits:TheStockTraderHub",
+    "stocktwits:TheUnmaker",
+    "stocktwits:Themadogtrader",
+    "stocktwits:openclassaction2",
+    "stocktwits:saladman777",
+    "stocktwits:stronginvestor1994",
+    "stocktwits:thesupine"
+   ]
+  },
+  "META": {
+   "reason": "فشل فحص AAOIFI (مشكوك): عدد الأسهم أو السعر غير متوفر",
+   "ts": "2026-12-04T11:06:32.950800+00:00",
+   "promoters": []
+  },
+  "PEP": {
+   "reason": "فشل فحص AAOIFI (حرام): الديون 34.5% ≥ 30%",
+   "ts": "2026-12-04T11:06:37.006149+00:00",
+   "promoters": []
+  },
+  "PLTR": {
+   "reason": "فشل فحص AAOIFI (حرام): الدخل المحرم 5.12% ≥ 5%",
+   "ts": "2026-12-04T11:06:38.575158+00:00",
+   "promoters": []
+  },
+  "SMCI": {
+   "reason": "فشل فحص AAOIFI (حرام): الودائع/الأوراق بفائدة 41.1% ≥ 30%",
+   "ts": "2026-12-04T11:06:39.663062+00:00",
+   "promoters": []
+  },
+  "UNH": {
+   "reason": "فشل فحص AAOIFI (حرام): النشاط الأساسي محرم: SIC 6324 Hospital & Medical Service Plans",
+   "ts": "2026-12-04T11:06:42.817287+00:00",
+   "promoters": []
+  },
+  "XOM": {
+   "reason": "فشل فحص AAOIFI (مشكوك): الإيرادات غير متوفرة في القوائم",
+   "ts": "2026-12-04T11:06:43.347531+00:00",
+   "promoters": []
+  }
+ },
+ "accounts": {
+  "stocktwits:AdamBrennan2": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Cheetah007": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:EpicComeback": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Flickted": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Gobabygo": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:InHibernation": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Jack90": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Jonas842": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Mipel": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:RoniToni": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:SA449": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:SPD2025": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:ShakeThatMoneyMaker": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:StockAuthority123": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:StockPlaza": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Stockadvisor07": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Sub_Zero0": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:TheStockTraderHub": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:TheUnmaker": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:Themadogtrader": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:openclassaction2": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:saladman777": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:stronginvestor1994": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  },
+  "stocktwits:thesupine": {
+   "tickers": [
+    "AMD"
+   ],
+   "ts": "2026-12-04T11:06:17.936616+00:00"
+  }
+ }
+}
