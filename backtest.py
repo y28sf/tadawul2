@@ -242,6 +242,32 @@ def tournament(prices, end=None):
     return rows, best, oos
 
 
+def print_details(m):
+    from agents.mufti import _HIST_SCREEN
+    from collections import Counter
+    v = Counter(r["verdict"] for r in _HIST_SCREEN.values())
+    print(f"\n[المفتي] فحوصات تاريخية: {dict(v)}")
+    last = {}
+    for k, r in _HIST_SCREEN.items():
+        t = k.split("@")[0]
+        if t not in last or k > last[t][0]:
+            last[t] = (k, r)
+    for t, (k, r) in sorted(last.items()):
+        print(f"  {k}: {r['verdict']} — {r['reason'][:110]}")
+    print("\n[كل سنة] البوت مقابل SPUS:")
+    pc = lambda x, f="+.1%": "—" if x is None else format(x, f)  # noqa: E731
+    for y, r in m.get("per_year", {}).items():
+        print(f"  {y}: البوت {pc(r['bot_return'])} | SPUS {pc(r['spus_return'])} | "
+              f"صفقات {r['trades']} | نجاح {pc(r['hit_rate'], '.0%')}")
+    print("\n[الأزمات]:")
+    for n, r in m.get("stress", {}).items():
+        if "bot_return" in r:
+            print(f"  {n}: البوت {r['bot_return']:+.1%} (أقصى تراجع {r['bot_max_dd']:.1%}) | SPUS {r['spus_return']:+.1%} "
+                  f"(أقصى تراجع {r['spus_max_dd']:.1%}) | صفقات {r['trades']} خاسرة {r['losers']}")
+        else:
+            print(f"  {n}: {r}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--params")
@@ -251,6 +277,11 @@ def main():
     a = ap.parse_args()
     prices = load_prices("2020-01-01", a.end)
     C.REPORTS.mkdir(exist_ok=True)
+    C.VERSIONS.mkdir(exist_ok=True)
+    print(f"[بيانات] {len(prices)} أداة محمّلة من {len(UNIVERSE['etfs']) + len(UNIVERSE['stocks'])}: "
+          f"{', '.join(sorted(prices))}")
+    for t, df in sorted(prices.items()):
+        print(f"  {t}: {df.index.min().date()} → {df.index.max().date()} ({len(df)} يوم)")
     if a.tournament:
         rows, best, oos = tournament(prices, a.end)
         params = {**DEFAULT_PARAMS, **best[2]}
@@ -263,6 +294,7 @@ def main():
         params = json.loads(open(a.params, encoding="utf-8").read())["params"] if a.params else {}
         res = run(params, a.start, a.end, prices)
         tag = f"backtest_{a.start}"
+    print_details(res["metrics"])
     (C.REPORTS / f"{tag}_metrics.json").write_text(json.dumps(res["metrics"], ensure_ascii=False, indent=1, default=str),
                                                   encoding="utf-8")
     pd.DataFrame(res["trades"]).to_csv(C.REPORTS / f"{tag}_trades.csv", index=False)
