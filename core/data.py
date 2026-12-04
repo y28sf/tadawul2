@@ -96,3 +96,29 @@ def latest_price(ticker: str) -> float:
         pass
     df = get_history(ticker, start=(pd.Timestamp.now() - pd.Timedelta(days=10)).strftime("%Y-%m-%d"), refresh=True)
     return float(df["Close"].iloc[-1])
+
+
+def latest_prices(tickers) -> dict[str, float]:
+    """أسعار اللحظة لعدة أسهم بطلب واحد (أسرع وأخف على Yahoo)."""
+    import yfinance as yf
+    tickers = sorted(set(tickers))
+    out = {}
+    if not tickers:
+        return out
+    try:
+        df = yf.download(tickers, period="1d", interval="1m", progress=False, threads=False, auto_adjust=True)
+        close = df["Close"] if "Close" in df else df
+        if isinstance(close, pd.Series):
+            close = close.to_frame(tickers[0])
+        for t in tickers:
+            if t in close and close[t].dropna().size:
+                out[t] = float(close[t].dropna().iloc[-1])
+    except Exception:  # noqa: BLE001
+        pass
+    for t in tickers:
+        if t not in out:
+            try:
+                out[t] = latest_price(t)
+            except DataUnavailable:
+                pass
+    return out

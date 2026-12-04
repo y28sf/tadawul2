@@ -73,7 +73,18 @@ def cik_for(ticker: str) -> str | None:
     return _TICKERS.get(ticker.upper().replace(".", "-"))
 
 
+_FACTS_MEM: dict = {}
+_HIST_SCREEN: dict = {}   # كاش الفحص التاريخي (backtest) مشترك بين الفرق
+
+
 def _facts(cik: str) -> dict:
+    if cik in _FACTS_MEM:
+        return _FACTS_MEM[cik]
+    _FACTS_MEM[cik] = _facts_load(cik)
+    return _FACTS_MEM[cik]
+
+
+def _facts_load(cik: str) -> dict:
     p = FACTS_DIR / f"{cik}.json"
     if p.exists() and (time.time() - p.stat().st_mtime) < 7 * 86400:
         return json.loads(p.read_text())
@@ -152,7 +163,7 @@ class Mufti:
         asof = asof or date.today()
         t = ticker.upper()
         key = t if live else f"{t}@{asof.isoformat()[:7]}"   # backtest: كاش شهري
-        cached = self.cache.get(key)
+        cached = self.cache.get(key) if live else _HIST_SCREEN.get(key)
         if cached and (asof - date.fromisoformat(cached["asof"])).days < C.SHARIA_RESCREEN_DAYS:
             return cached
 
@@ -164,7 +175,10 @@ class Mufti:
             res = self._screen_stock(t, price, asof)
         res["asof"] = asof.isoformat()
         res["ticker"] = t
-        self.cache[key] = res
+        if live:
+            self.cache[key] = res
+        else:
+            _HIST_SCREEN[key] = res
         if live:
             self._save()
             if res["verdict"] != HALAL:

@@ -3,23 +3,28 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+env:
+  PYTHONUNBUFFERED: "1"
 jobs:
   backtest:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with:
+          python-version: "3.12"
+          cache: pip
       - run: pip install -r requirements.txt
       - name: Backtest V0 2021 -> today
-        run: python backtest.py --start 2021-01-01 | tee reports/backtest_V0_console.txt
+        run: mkdir -p reports && python backtest.py --start 2021-01-01 2>&1 | tee reports/backtest_V0_console.txt; exit ${PIPESTATUS[0]}
       - name: 10-team tournament (select 2021-2024, test 2025-today)
-        run: python backtest.py --tournament | tee reports/tournament_console.txt
+        run: python backtest.py --tournament 2>&1 | tee reports/tournament_console.txt; exit ${PIPESTATUS[0]}
       - name: Commit results
+        if: always()
         run: |
           git config user.name "tadawul2-bot"
           git config user.email "tadawul2-bot@users.noreply.github.com"
           git add reports versions data
           git commit -m "Phase 0 backtest results" || echo "nothing to commit"
-          git push
+          git pull -q --rebase -X theirs && git push -q

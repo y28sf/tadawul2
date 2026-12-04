@@ -1,35 +1,78 @@
 name: paper-trading
+# التوقيت UTC. السوق الأمريكي: 14:30-21:00 UTC شتاءً (6:30م - 1:00ص عمان)، 13:30-20:00 صيفاً.
+#
+# الوضع يتحدد تلقائياً من حالة المستودع:
+#  - عام (Public): الدقائق مجانية. كل تشغيل يشتغل متواصل (--loop): يفحص الوقف/الهدف كل دقيقة
+#    ويدوّر صفقات جديدة كل 10 دقائق. حد الـ job في GitHub 6 ساعات والسوق 6.5 ساعات،
+#    فالتشغيل الأول يغطي أول ~5 ساعات والتشغيل الثاني (ينتظر في الطابور) يكمّل لين الإغلاق.
+#  - خاص (Private): دورة وحدة قصيرة في كل موعد، علشان ما نخلص حد 2000 دقيقة الشهري.
 on:
   schedule:
-    - cron: "0 12 * * 1-5"          # 4:00م عمان: تجهيز المرشحين + فحص شرعي
-    - cron: "*/30 14-20 * * 1-5"    # وقت السوق الأمريكي (6:30م - 1:00ص عمان شتاءً)
-    - cron: "30 22 * * 1-5"         # بعد الإغلاق: التقييم
+    - cron: "15 13 * * 1-5"   # تجهيز المرشحين + بداية الجلسة الأولى
+    - cron: "0 17 * * 1-5"    # الجلسة الثانية (عام) / دورة (خاص)
+    - cron: "40 19 * * 1-5"   # احتياط قرب الإغلاق
+    - cron: "30 21 * * 1-5"   # بعد الإغلاق: التقييم
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto / loop / cycle / prepare / evaluate"
+        default: auto
 permissions:
   contents: write
-concurrency: { group: paper-trading, cancel-in-progress: false }
+env:
+  PYTHONUNBUFFERED: "1"
+concurrency:
+  group: paper-trading
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with:
+          python-version: "3.12"
+          cache: pip
       - run: pip install -r requirements.txt
-      - name: Prepare (outside market hours)
-        if: github.event.schedule == '0 12 * * 1-5' || github.event_name == 'workflow_dispatch'
-        run: python paper_trade.py --prepare
-      - name: Trade cycle
-        if: github.event.schedule == '*/30 14-20 * * 1-5'
-        run: python paper_trade.py --cycle ${{ vars.TRADING_VERSION && format('--version {0}', vars.TRADING_VERSION) || '' }}
-      - name: Evaluate
-        if: github.event.schedule == '30 22 * * 1-5'
-        run: python evaluate.py
-      - name: Save state
+      - name: Decide mode
+        id: mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+          SCHED: ${{ github.event.schedule }}
+        run: |
+          PRIVATE=$(gh api "repos/${{ github.repository }}" --jq .private || echo true)
+          MODE="${INPUT_MODE:-auto}"
+          if [ "$MODE" = "auto" ]; then
+            if [ "$SCHED" = "30 21 * * 1-5" ]; then MODE=evaluate
+            elif [ "$PRIVATE" = "false" ]; then MODE=loop
+            else MODE=cycle; fi
+          fi
+          PREP=false
+          if [ "$SCHED" = "15 13 * * 1-5" ] || [ ! -f data/candidates.json ]; then PREP=true; fi
+          echo "private=$PRIVATE mode=$MODE prepare=$PREP"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "prepare=$PREP" >> "$GITHUB_OUTPUT"
+      - name: Git identity
         run: |
           git config user.name "tadawul2-bot"
           git config user.email "tadawul2-bot@users.noreply.github.com"
+      - name: Prepare candidates (social + Sharia screen)
+        if: steps.mode.outputs.prepare == 'true' || steps.mode.outputs.mode == 'prepare'
+        run: python paper_trade.py --prepare
+      - name: Trade (one cycle)
+        if: steps.mode.outputs.mode == 'cycle'
+        run: python paper_trade.py --cycle ${{ vars.TRADING_VERSION && format('--version {0}', vars.TRADING_VERSION) || '' }}
+      - name: Trade (continuous loop, public repo)
+        if: steps.mode.outputs.mode == 'loop'
+        run: python paper_trade.py --loop --max-minutes 320 --checkpoint ${{ vars.TRADING_VERSION && format('--version {0}', vars.TRADING_VERSION) || '' }}
+      - name: Evaluate vs SPUS
+        if: steps.mode.outputs.mode == 'evaluate'
+        run: python evaluate.py
+      - name: Save state
+        if: always()
+        run: |
           git add data reports versions
-          git commit -m "paper trading $(date -u +%F_%H%M)" || echo "nothing to commit"
-          git pull --rebase && git push
+          git commit -qm "paper trading $(date -u +%F_%H%M) UTC" || echo "nothing to commit"
+          git pull -q --rebase -X theirs && git push -q
