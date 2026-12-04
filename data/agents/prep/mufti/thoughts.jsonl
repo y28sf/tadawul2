@@ -53,3 +53,4 @@
 {"ts": "2026-12-04", "agent": "mufti", "thought": "فحص VRTX: حلال — ديون 3.3%، نقد/أوراق 7.3%، دخل محرم 4.09% — Pharmaceutical Preparations", "ratios": {"debt_to_mcap": 0.03329034500835202, "interest_assets_to_mcap": 0.07277959716332441, "impure_to_revenue": 0.04090390207727496, "mcap": 135072195823.5, "sic": 2834}}
 {"ts": "2026-12-04", "agent": "mufti", "thought": "فحص XOM: مشكوك — الإيرادات غير متوفرة في القوائم", "ratios": {}}
 {"ts": "2026-12-04T11:06:43.349012+00:00", "agent": "mufti", "thought": "مراجعة قبل السوق: 0 درس عندي، و market_lessons.md مقروء"}
+{"ts": "2026-12-04T14:27:21.923295+00:00", "agent": "mufti", "thought": "مراجعة قبل السوق: 0 درس عندي، و market_lessons.md مقروء"}
