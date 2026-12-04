@@ -1,0 +1,703 @@
+[
+ {
+  "ts": "2021-01-27",
+  "text": "خسارة MRK -5.3% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0001"
+  ]
+ },
+ {
+  "ts": "2021-01-29",
+  "text": "خسارة SPUS -3.5% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0002"
+  ]
+ },
+ {
+  "ts": "2021-02-22",
+  "text": "خسارة CSCO -5.5% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0006"
+  ]
+ },
+ {
+  "ts": "2021-03-05",
+  "text": "خسارة CDNS -10.0% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0008"
+  ]
+ },
+ {
+  "ts": "2021-03-05",
+  "text": "الزخم كان ضعيف (RSI<55) — اطلب زخم أقوى",
+  "rule": {
+   "type": "min_rsi",
+   "value": 55
+  },
+  "confirmations": 2,
+  "trades": [
+   "T0008",
+   "T0011"
+  ]
+ },
+ {
+  "ts": "2021-03-25",
+  "text": "خسارة MU -4.1% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0011"
+  ]
+ },
+ {
+  "ts": "2021-04-14",
+  "text": "خسارة CSCO -0.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0015"
+  ]
+ },
+ {
+  "ts": "2021-07-01",
+  "text": "خسارة SPRE -0.9% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0022"
+  ]
+ },
+ {
+  "ts": "2021-08-05",
+  "text": "خسارة AAPL -0.4% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0028"
+  ]
+ },
+ {
+  "ts": "2021-08-16",
+  "text": "خسارة QCOM -0.6% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0029"
+  ]
+ },
+ {
+  "ts": "2021-08-20",
+  "text": "خسارة AMD -6.1% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0030"
+  ]
+ },
+ {
+  "ts": "2021-08-20",
+  "text": "دخلت بعد صعود كبير (>15% في 20 يوم) وخسرت — لا تطارد",
+  "rule": {
+   "type": "max_ret20",
+   "value": 0.15
+  },
+  "confirmations": 2,
+  "trades": [
+   "T0030",
+   "T0038"
+  ]
+ },
+ {
+  "ts": "2021-09-13",
+  "text": "خسارة SPUS -2.2% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0034"
+  ]
+ },
+ {
+  "ts": "2021-09-29",
+  "text": "خسارة PLTR -11.0% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0038"
+  ]
+ },
+ {
+  "ts": "2021-10-01",
+  "text": "خسارة TMO -5.9% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0037"
+  ]
+ },
+ {
+  "ts": "2021-11-12",
+  "text": "خسارة NOW -1.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0041"
+  ]
+ },
+ {
+  "ts": "2021-12-02",
+  "text": "خسارة COST -4.8% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0045"
+  ]
+ },
+ {
+  "ts": "2021-12-03",
+  "text": "خسارة HLAL -2.6% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0044"
+  ]
+ },
+ {
+  "ts": "2021-12-20",
+  "text": "خسارة INTU -10.9% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0049"
+  ]
+ },
+ {
+  "ts": "2022-01-06",
+  "text": "خسارة ABT -3.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0052"
+  ]
+ },
+ {
+  "ts": "2022-01-06",
+  "text": "خسارة AAPL -2.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0053"
+  ]
+ },
+ {
+  "ts": "2022-01-11",
+  "text": "خسارة LLY -5.0% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0054"
+  ]
+ },
+ {
+  "ts": "2022-01-11",
+  "text": "خسارة PG -3.5% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0056"
+  ]
+ },
+ {
+  "ts": "2022-01-20",
+  "text": "خسارة MU -8.5% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0055"
+  ]
+ },
+ {
+  "ts": "2022-01-26",
+  "text": "خسارة PEP -3.0% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0057"
+  ]
+ },
+ {
+  "ts": "2022-02-18",
+  "text": "خسارة CVX -0.5% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0058"
+  ]
+ },
+ {
+  "ts": "2022-08-22",
+  "text": "خسارة HLAL -3.1% (stop) في سوق هابط",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0059"
+  ]
+ },
+ {
+  "ts": "2022-08-22",
+  "text": "خسارة في سوق هابط — الحجم المخفّض كان في محله",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0059"
+  ]
+ },
+ {
+  "ts": "2022-08-26",
+  "text": "خسارة HLAL -3.0% (stop) في سوق هابط",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0060"
+  ]
+ },
+ {
+  "ts": "2022-08-26",
+  "text": "خسارة في سوق هابط — الحجم المخفّض كان في محله",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0060"
+  ]
+ },
+ {
+  "ts": "2023-02-21",
+  "text": "خسارة SPRE -4.9% (stop) في سوق متقلب",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0062"
+  ]
+ },
+ {
+  "ts": "2023-02-21",
+  "text": "خسارة في سوق متقلب — الحجم المخفّض كان في محله",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0062"
+  ]
+ },
+ {
+  "ts": "2023-02-24",
+  "text": "خسارة MSFT -7.3% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0065"
+  ]
+ },
+ {
+  "ts": "2023-02-27",
+  "text": "خسارة ODFL -2.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0064"
+  ]
+ },
+ {
+  "ts": "2023-03-13",
+  "text": "خسارة LIN -5.7% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0069"
+  ]
+ },
+ {
+  "ts": "2023-04-14",
+  "text": "خسارة CTAS -1.1% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0072"
+  ]
+ },
+ {
+  "ts": "2023-05-04",
+  "text": "خسارة HLAL -0.7% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0075"
+  ]
+ },
+ {
+  "ts": "2023-05-12",
+  "text": "خسارة SPUS -0.2% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0076"
+  ]
+ },
+ {
+  "ts": "2023-06-15",
+  "text": "خسارة CRM -0.6% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0082"
+  ]
+ },
+ {
+  "ts": "2023-08-03",
+  "text": "خسارة CTAS -2.9% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0089"
+  ]
+ },
+ {
+  "ts": "2023-08-22",
+  "text": "خسارة AMZN -4.2% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0091"
+  ]
+ },
+ {
+  "ts": "2023-09-11",
+  "text": "خسارة NVDA -2.9% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0093"
+  ]
+ },
+ {
+  "ts": "2023-10-06",
+  "text": "خسارة COST -3.9% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0094"
+  ]
+ },
+ {
+  "ts": "2023-10-20",
+  "text": "خسارة MU -3.5% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0095"
+  ]
+ },
+ {
+  "ts": "2023-10-23",
+  "text": "خسارة SNPS -3.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0096"
+  ]
+ },
+ {
+  "ts": "2023-10-26",
+  "text": "خسارة VRTX -2.1% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0097"
+  ]
+ },
+ {
+  "ts": "2023-12-22",
+  "text": "خسارة SNPS -5.9% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0106"
+  ]
+ },
+ {
+  "ts": "2024-01-04",
+  "text": "خسارة ACN -4.4% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0112"
+  ]
+ },
+ {
+  "ts": "2024-01-19",
+  "text": "خسارة SPRE -1.2% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0114"
+  ]
+ },
+ {
+  "ts": "2024-02-13",
+  "text": "خسارة ANET -12.0% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0122"
+  ]
+ },
+ {
+  "ts": "2024-02-21",
+  "text": "خسارة FTNT -9.2% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0120"
+  ]
+ },
+ {
+  "ts": "2024-03-14",
+  "text": "خسارة ODFL -5.6% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0126"
+  ]
+ },
+ {
+  "ts": "2024-03-15",
+  "text": "خسارة AMZN -1.9% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0127"
+  ]
+ },
+ {
+  "ts": "2024-04-02",
+  "text": "خسارة LIN -1.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0129"
+  ]
+ },
+ {
+  "ts": "2024-04-02",
+  "text": "خسارة HD -4.8% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0130"
+  ]
+ },
+ {
+  "ts": "2024-05-17",
+  "text": "خسارة AMZN -0.9% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0131"
+  ]
+ },
+ {
+  "ts": "2024-05-30",
+  "text": "خسارة PANW -7.3% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0132"
+  ]
+ },
+ {
+  "ts": "2024-05-31",
+  "text": "خسارة SPUS -2.1% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0133"
+  ]
+ },
+ {
+  "ts": "2024-06-17",
+  "text": "خسارة SPWO -0.4% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0136"
+  ]
+ },
+ {
+  "ts": "2024-07-08",
+  "text": "خسارة MU -8.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0139"
+  ]
+ },
+ {
+  "ts": "2024-07-18",
+  "text": "خسارة UMMA -2.3% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0141"
+  ]
+ },
+ {
+  "ts": "2024-07-19",
+  "text": "خسارة HLAL -2.1% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0143"
+  ]
+ },
+ {
+  "ts": "2024-08-07",
+  "text": "خسارة SPRE -1.1% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0144"
+  ]
+ },
+ {
+  "ts": "2024-08-16",
+  "text": "خسارة ABT -0.4% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0145"
+  ]
+ },
+ {
+  "ts": "2024-08-16",
+  "text": "خسارة PG -1.8% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0146"
+  ]
+ },
+ {
+  "ts": "2024-09-06",
+  "text": "خسارة CSCO -4.1% (time) في سوق متقلب",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0148"
+  ]
+ },
+ {
+  "ts": "2024-09-06",
+  "text": "خسارة في سوق متقلب — الحجم المخفّض كان في محله",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0148"
+  ]
+ },
+ {
+  "ts": "2024-10-04",
+  "text": "خسارة SPRE -2.7% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0149"
+  ]
+ },
+ {
+  "ts": "2024-10-04",
+  "text": "خسارة LIN -1.5% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0150"
+  ]
+ },
+ {
+  "ts": "2024-10-30",
+  "text": "خسارة ANET -4.0% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0152"
+  ]
+ },
+ {
+  "ts": "2024-10-30",
+  "text": "خسارة UBER -0.7% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0153"
+  ]
+ },
+ {
+  "ts": "2024-11-14",
+  "text": "خسارة TXN -6.2% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0157"
+  ]
+ },
+ {
+  "ts": "2024-11-15",
+  "text": "خسارة SPUS -3.2% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0158"
+  ]
+ },
+ {
+  "ts": "2024-11-19",
+  "text": "خسارة INTU -7.3% (stop) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0160"
+  ]
+ },
+ {
+  "ts": "2024-12-10",
+  "text": "خسارة CSCO -0.6% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0162"
+  ]
+ },
+ {
+  "ts": "2024-12-13",
+  "text": "خسارة HD -2.9% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0163"
+  ]
+ },
+ {
+  "ts": "2024-12-24",
+  "text": "خسارة CRM -2.5% (time) في سوق صاعد",
+  "rule": null,
+  "confirmations": 1,
+  "trades": [
+   "T0164"
+  ]
+ }
+]

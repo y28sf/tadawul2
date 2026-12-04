@@ -1,0 +1,58 @@
+{
+ "trades": 85,
+ "final_equity": 66.43554593992152,
+ "total_return": 0.02208532215263892,
+ "max_drawdown": -0.14303673182740295,
+ "spus_buy_hold_return": 0.3140571964607566,
+ "beats_spus": false,
+ "hit_rate": 0.5058823529411764,
+ "avg_win": 0.05191205075137179,
+ "avg_loss": -0.05021117802276408,
+ "win_loss_ratio": 1.033874384063178,
+ "biggest_loss_pct": -0.13003706480093283,
+ "biggest_loss_usd": -2.02230227171178,
+ "expectancy_per_trade": 0.0014511612394458296,
+ "profit_factor": 1.044676468624124,
+ "purification_total_usd": 0.3846000000000001,
+ "trades_in_bear_or_choppy": 0,
+ "t_stat": 0.2245712666371431,
+ "p_value_mean_gt_0": 0.4111564099239094,
+ "p_value_vs_random": 0.6385,
+ "random_hit_rate_avg": 0.47677647058823525,
+ "luck_or_strategy": "غالباً حظ / ما يختلف عن الدخول العشوائي",
+ "per_year": {
+  "2025": {
+   "bot_return": -0.11840429378867301,
+   "spus_return": 0.19943201063354477,
+   "trades": 41,
+   "hit_rate": 0.3902439024390244
+  },
+  "2026": {
+   "bot_return": 0.18201986947340787,
+   "spus_return": 0.0923579224638782,
+   "trades": 44,
+   "hit_rate": 0.6136363636363636
+  }
+ },
+ "stress": {
+  "هبوط 2022 كامل": {
+   "note": "خارج فترة البيانات"
+  },
+  "رسوم أبريل 2025": {
+   "bot_return": -0.12427117628286588,
+   "bot_max_dd": -0.12427117628286588,
+   "spus_return": -0.04447009424308712,
+   "spus_max_dd": -0.21943056285302176,
+   "trades": 6,
+   "losers": "6"
+  },
+  "أزمة Nvidia نوفمبر 2026": {
+   "bot_return": -0.007846503608616051,
+   "bot_max_dd": -0.046667475095551914,
+   "spus_return": -0.06713237157157148,
+   "spus_max_dd": -0.14124110626814723,
+   "trades": 4,
+   "losers": "2"
+  }
+ }
+}
