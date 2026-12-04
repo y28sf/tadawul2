@@ -1,0 +1,8 @@
+{
+  "_note": "مرشحين للـ backtest: صناديق حلال معتمدة + أسهم كبيرة أمريكية. المفتي يفحص كل سهم بنفسه في كل تاريخ (point-in-time) — وجوده هنا ما يعني إنه حلال.",
+  "etfs": ["SPUS", "HLAL", "UMMA", "SPTE", "SPRE", "SPWO"],
+  "stocks": ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA", "AVGO", "LLY", "XOM", "JNJ", "PG",
+             "ADBE", "CRM", "AMD", "COST", "MRK", "CVX", "TXN", "QCOM", "INTU", "AMAT", "LRCX", "KLAC",
+             "ISRG", "TMO", "ABT", "NKE", "LIN", "ACN", "CSCO", "PEP", "HD", "UNH", "ANET", "PANW",
+             "SNPS", "CDNS", "VRTX", "REGN", "MU", "NOW", "FTNT", "CTAS", "ODFL", "PLTR", "UBER", "SMCI"]
+}

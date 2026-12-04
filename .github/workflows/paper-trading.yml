@@ -1,0 +1,35 @@
+name: paper-trading
+on:
+  schedule:
+    - cron: "0 12 * * 1-5"          # 4:00م عمان: تجهيز المرشحين + فحص شرعي
+    - cron: "*/30 14-20 * * 1-5"    # وقت السوق الأمريكي (6:30م - 1:00ص عمان شتاءً)
+    - cron: "30 22 * * 1-5"         # بعد الإغلاق: التقييم
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: paper-trading, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Prepare (outside market hours)
+        if: github.event.schedule == '0 12 * * 1-5' || github.event_name == 'workflow_dispatch'
+        run: python paper_trade.py --prepare
+      - name: Trade cycle
+        if: github.event.schedule == '*/30 14-20 * * 1-5'
+        run: python paper_trade.py --cycle ${{ vars.TRADING_VERSION && format('--version {0}', vars.TRADING_VERSION) || '' }}
+      - name: Evaluate
+        if: github.event.schedule == '30 22 * * 1-5'
+        run: python evaluate.py
+      - name: Save state
+        run: |
+          git config user.name "tadawul2-bot"
+          git config user.email "tadawul2-bot@users.noreply.github.com"
+          git add data reports versions
+          git commit -m "paper trading $(date -u +%F_%H%M)" || echo "nothing to commit"
+          git pull --rebase && git push

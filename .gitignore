@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/prices/
+data/sec_facts/
+data/sec_company_tickers.json
