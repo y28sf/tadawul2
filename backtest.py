@@ -227,7 +227,7 @@ def tournament(prices, end=None):
     """10 فرق: كل فرق يتداول 2021-2024 (اختيار)، الأفضل يُختبر على 2025-اليوم (بيانات ما شافها)."""
     rows = []
     for i, v in enumerate(TEAM_VARIANTS, 1):
-        r = run(v, "2021-01-01", "2024-12-31", prices, f"team{i:02d}", journal=False, verbose=False)
+        r = run(v, "2021-01-01", "2024-12-31", prices, f"backtest_teams/team{i:02d}", journal=False, verbose=False)
         m = r["metrics"]
         score = (m.get("total_return", -1) - m.get("spus_buy_hold_return", 0)) + 0.5 * m.get("hit_rate", 0) \
             + 0.5 * m.get("max_drawdown", -1)
